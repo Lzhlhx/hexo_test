@@ -13,16 +13,6 @@ if (!!$.prototype.justifiedGallery) {
 $(document).ready(function() {
 
   /**
-   * Shows the responsive navigation menu on mobile.
-   */
-  $("#main-links .icon a").click(function(event) {
-    event.preventDefault();
-    var nav = $("#main-links").toggleClass("responsive");
-    this.setAttribute("aria-expanded", nav.hasClass("responsive"));
-  });
-
-
-  /**
    * Controls the different versions of  the menu in blog post articles 
    * for Desktop, tablet and mobile.
    */
